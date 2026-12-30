@@ -8,7 +8,7 @@ def validate_board(board):
             return False
 
         for value in row:
-            if not isinstance(value, int) or value < 0 or value > 9:
+            if type(value) is not int or value < 0 or value > 9:
                 return False
 
     for i in range(9):

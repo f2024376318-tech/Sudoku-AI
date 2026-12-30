@@ -92,3 +92,10 @@ def test_find_empty_returns_none_for_full_board():
     ]
 
     assert find_empty(solved_board) is None
+
+
+def test_boolean_values_are_rejected():
+    board = [row[:] for row in PUZZLES["Easy"]]
+    board[0][0] = True
+
+    assert validate_board(board) is False
