@@ -112,3 +112,11 @@ def test_board_with_short_row_is_rejected():
     board[0] = board[0][:-1]
 
     assert validate_board(board) is False
+
+
+def test_filled_cell_has_no_candidates():
+    board = [row[:] for row in PUZZLES["Easy"]]
+
+    candidates = get_candidates(board, 0, 0)
+
+    assert candidates == set()
