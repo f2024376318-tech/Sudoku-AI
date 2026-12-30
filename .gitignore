@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.gradio/
+.ipynb_checkpoints/
+.env
+.DS_Store

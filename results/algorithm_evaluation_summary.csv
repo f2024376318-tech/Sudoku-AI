@@ -1,0 +1,9 @@
+Algorithm,Total_Puzzles,Successful_Solutions,Average_Execution_Time,Average_Search_Nodes,Success_Rate_Percent
+Advanced Logic,4,2,0.018437108599994124,,50.0
+Backtracking,4,4,0.05879686694995595,3369.25,100.0
+Logic Solver,4,2,0.001078061099997225,,50.0
+MRV,4,4,0.03834092994999305,97.25,100.0
+MRV + Degree + LCV,4,4,0.35860789385000086,332.0,100.0
+Naked Triples,4,2,0.022469052450003274,,50.0
+Pointing Pairs,4,2,0.02385409470000465,,50.0
+X-Wing,4,2,0.031592018249989376,,50.0
