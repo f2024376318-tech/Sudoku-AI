@@ -59,3 +59,28 @@ def test_solvers_do_not_modify_original_puzzle():
     solve_mrv(puzzle)
 
     assert puzzle == PUZZLES["Easy"]
+
+
+def test_solvers_preserve_original_numbers():
+    for solver in SOLVERS:
+        puzzle = [row[:] for row in PUZZLES["Easy"]]
+        result = solver(puzzle)
+
+        if result["solved"]:
+            solution = result["solution"]
+
+            for row in range(9):
+                for col in range(9):
+                    if puzzle[row][col] != 0:
+                        assert solution[row][col] == puzzle[row][col]
+
+from algorithms.sudoku_engine import validate_board
+
+
+def test_all_solvers_return_valid_solutions_for_easy_puzzle():
+    for solver in SOLVERS:
+        result = solver(PUZZLES["Easy"])
+
+        assert result["solved"] is True
+        assert validate_board(result["solution"]) is True
+        assert is_complete(result["solution"]) is True

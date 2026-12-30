@@ -54,6 +54,36 @@ results/benchmark_results.csv
 The evaluation summary is saved in:
 results/algorithm_evaluation_summary.csv
 
+### Hard Puzzle Results
+
+The Hard puzzle benchmark produced the following results:
+
+| Algorithm | Solved | Average Time (seconds) | Average Nodes |
+|---|---|---:|---:|
+| Backtracking | Yes | 0.170629 | 8969 |
+| MRV | Yes | 0.097300 | 217 |
+| Logic Solver | No | 0.000450 | Not recorded |
+| Advanced Logic | No | 0.048934 | Not recorded |
+| Pointing Pairs | No | 0.067424 | Not recorded |
+| X-Wing | No | 0.081182 | Not recorded |
+| Naked Triples | No | 0.056468 | Not recorded |
+| MRV + Degree + LCV | Yes | 1.258975 | 1158 |
+
+### Performance Analysis
+
+- Backtracking, MRV, and MRV + Degree + LCV successfully solved the Hard puzzle.
+- MRV explored only 217 nodes, compared with 8,969 nodes for Backtracking.
+- MRV also had a lower average execution time than Backtracking in this benchmark.
+- MRV + Degree + LCV explored fewer nodes than Backtracking but required more execution time than both Backtracking and MRV.
+- The five logic-based algorithms could not independently solve this Hard puzzle using their implemented techniques.
+
+The results show that different algorithms have different strengths.
+Search-based methods were more successful on the tested difficult puzzles,
+while the logic-based methods were limited by the techniques implemented.
+
+A missing search-node value means that the algorithm did not record
+a node count. It does not mean that zero nodes were explored.
+
 ## 6. Conclusion
 
 The project demonstrates how different Artificial Intelligence
@@ -63,5 +93,9 @@ The benchmark shows that search-based algorithms solved all
 four tested puzzles, while the implemented logic-based solvers
 solved two of the four puzzles.
 
-MRV achieved a lower average execution time than ordinary
-Backtracking in the current benchmark.
+MRV achieved a lower average execution time and explored fewer
+search nodes than ordinary Backtracking in the current benchmark.
+
+The results also demonstrate that combining search heuristics
+does not automatically guarantee faster execution. Algorithm
+performance depends on the puzzle and the techniques used.

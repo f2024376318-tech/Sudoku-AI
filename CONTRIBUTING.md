@@ -1,27 +1,32 @@
+
 # Sudoku AI - Team Contributions
 
 ## Project Team
 
-This project was developed by the following two members with instructor approval.
+This project was developed by two members with instructor approval.
 
 ### 1. Aleesha Naz
 
-- Worked on project development and implementation.
-- Contributed to Sudoku-solving algorithms.
-- Worked on testing and debugging.
-- Contributed to project documentation and evaluation.
+- Equally contributed to project planning and development.
+- Worked collaboratively on Sudoku-solving algorithms.
+- Participated in developing the application interface.
+- Contributed to testing, debugging, and performance evaluation.
+- Participated in project documentation.
 
 ### 2. Khunsha Shahbaz
 
-- Contributed to project development and implementation.
-- Worked on Sudoku-solving functionality.
-- Contributed to testing and debugging.
-- Assisted with documentation and project evaluation.
+- Equally contributed to project planning and development.
+- Worked collaboratively on Sudoku-solving algorithms.
+- Participated in developing the application interface.
+- Contributed to testing, debugging, and performance evaluation.
+- Participated in project documentation.
 
 ## Collaboration
 
-Both members collaborated on developing, testing, and improving Sudoku AI. Each member is expected to understand the complete system and explain its implementation during the project viva.
+Both members shared responsibilities equally throughout the development of Sudoku AI. They collaborated on implementation, testing, evaluation, debugging, and documentation.
+
+Both members are expected to understand the complete system and explain its implementation during the project viva.
 
 ## Contribution Policy
 
-All contributions should be genuine and accurately represented. Changes should be tested before being included in the final project.
+All contributions are genuine and represented equally. Both members participated in developing and verifying the final project.
