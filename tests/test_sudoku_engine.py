@@ -134,3 +134,10 @@ def test_board_with_duplicate_in_column_is_invalid():
     board[1][0] = board[0][0]
 
     assert validate_board(board) is False
+
+
+def test_board_with_duplicate_in_same_box_is_invalid():
+    board = [row[:] for row in PUZZLES["Easy"]]
+    board[1][1] = board[0][0]
+
+    assert validate_board(board) is False
