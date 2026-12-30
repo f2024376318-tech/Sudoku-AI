@@ -120,3 +120,10 @@ def test_filled_cell_has_no_candidates():
     candidates = get_candidates(board, 0, 0)
 
     assert candidates == set()
+
+
+def test_board_with_duplicate_in_row_is_invalid():
+    board = [row[:] for row in PUZZLES["Easy"]]
+    board[0][2] = board[0][0]
+
+    assert validate_board(board) is False
