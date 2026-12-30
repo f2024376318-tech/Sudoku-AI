@@ -99,3 +99,16 @@ def test_boolean_values_are_rejected():
     board[0][0] = True
 
     assert validate_board(board) is False
+
+
+def test_board_with_fewer_than_nine_rows_is_rejected():
+    board = [row[:] for row in PUZZLES["Easy"][:-1]]
+
+    assert validate_board(board) is False
+
+
+def test_board_with_short_row_is_rejected():
+    board = [row[:] for row in PUZZLES["Easy"]]
+    board[0] = board[0][:-1]
+
+    assert validate_board(board) is False
